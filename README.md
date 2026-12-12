@@ -60,11 +60,4 @@ Trello is used to organize tasks, assign responsibilities, and monitor project p
 
 This repository contains the planning, requirements, design, documentation, and proposed testing deliverables for the Software Engineering course project. It does not represent a completed, deployed software application.
 
-## Academic Information
 
-**Course:** Software Engineering  
-**Project:** StudySync  
-**Institution:** American International University-Bangladesh (AIUB)  
-**Semester:** Fall 2026–2027
-
----
