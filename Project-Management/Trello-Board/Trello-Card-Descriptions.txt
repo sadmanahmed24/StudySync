@@ -1,0 +1,130 @@
+# StudySync – Trello Board Documentation
+
+Project: StudySync – A Student Academic Management and Personalized Learning System
+
+Board: StudySync – Team Task Tracking
+
+Board URL: https://trello.com/b/ruLEiJvo/studysync-team-task-tracking
+
+## 1. Member 1 – Project Coordination
+
+### M1-01: Project Background and Scrum Process
+Assigned Member: Member 1  
+Branch: Member-01-Task  
+Description: Prepare the project background, objectives, scope and Agile Scrum process documentation.  
+Deliverable: Section 1 – Project Background and Scrum Process.
+
+### M1-02: System Architecture Diagram
+Assigned Member: Member 1  
+Branch: Member-01-Task  
+Description: Prepare the overall three-layer architecture showing the student/browser, presentation layer, application services, data layer and external AI API.  
+Deliverable: Section 4 – System Architecture Diagram.
+
+### M1-03: Figma UI Design
+Assigned Member: Member 1  
+Branch: Member-01-Task  
+Description: Design the student Login, Registration and overall Student Dashboard interfaces using Figma.  
+Deliverable: Section 4 – Login, Registration and Dashboard UI.
+
+### M1-04: Functional Test Cases
+Assigned Member: Member 1  
+Branch: Member-01-Task  
+Description: Prepare four functional test cases covering student registration, dashboard loading, module navigation and logout/session handling.  
+Deliverable: Section 6 – Member 1 Test Cases.
+
+### M1-05: GitHub and Final Report Management
+Assigned Member: Member 1 (Coordinator)  
+Branch: Member-01-Task  
+Description: Coordinate the central GitHub repository, member branches, commits, pull requests, merge evidence, Trello board and final report integration.  
+Deliverable: Section 5 – Git Workflow and Trello Documentation/Evidence.
+
+## 2. Member 2 – Academic Planning and Modules
+
+### M2-01: Project Timeline and Gantt Chart
+Assigned Member: Member 2  
+Branch: Member-02-Task  
+Description: Prepare the project schedule and one-month Gantt chart showing planned activities, duration and sequence.  
+Deliverable: Section 2 – Project Timeline/Gantt Chart.
+
+### M2-02: Use Case Diagram
+Assigned Member: Member 2  
+Branch: Member-02-Task  
+Description: Design the StudySync Use Case Diagram showing the student actor, system functions and relationships.  
+Deliverable: Section 4 – Use Case Diagram.
+
+### M2-03: Academic Module UI Design
+Assigned Member: Member 2  
+Branch: Member-02-Task  
+Description: Prepare Figma interfaces for Course Management, Assignment Management and Examination Management.  
+Deliverable: Section 4 – Academic Module UI Design.
+
+### M2-04: Functional Test Cases
+Assigned Member: Member 2  
+Branch: Member-02-Task  
+Description: Prepare four functional test cases covering User Management and Authentication, Course Management, Assignment Management and Examination Management.  
+Deliverable: Section 6 – Member 2 Test Cases.
+
+## 3. Member 3 – Requirements and Database Design
+
+### M3-01: Software Requirements Specification (SRS)
+Assigned Member: Member 3  
+Branch: Member-03-Task  
+Description: Prepare the SRS, including project scope, functional and non-functional requirements, user stories and requirements traceability.  
+Deliverable: Section 3 – SRS.
+
+### M3-02: Entity Relationship Diagram (ERD)
+Assigned Member: Member 3  
+Branch: Member-03-Task  
+Description: Design the database ERD, identifying entities, attributes, primary keys, foreign keys and relationships.  
+Deliverable: Section 4 – ER Diagram.
+
+### M3-03: Study Planner and Calendar UI
+Assigned Member: Member 3  
+Branch: Member-03-Task  
+Description: Prepare Figma interfaces for the Study Planner and Calendar, aligned with project requirements and student workflows.  
+Deliverable: Section 4 – Study Planner and Calendar UI.
+
+### M3-04: Study Planner and Calendar Test Cases
+Assigned Member: Member 3  
+Branch: Member-03-Task  
+Description: Prepare four test cases covering the creation and editing of study sessions and calendar display/navigation.  
+Deliverable: Section 6 – Member 3 Test Cases.
+
+## 4. Member 4 – AI Features and Project Evaluation
+
+### M4-01: AI Assistant and Academic Progress UI
+Assigned Member: Member 4  
+Branch: Member-4-Task  
+Description: Prepare Figma interfaces for the AI Learning Assistant and Academic Progress Dashboard.  
+Deliverable: Section 4 – AI Assistant and Academic Progress UI.
+
+### M4-02: Testing Levels and Functional Test Cases
+Assigned Member: Member 4  
+Branch: Member-4-Task  
+Description: Document Unit, Integration, System, Regression and Acceptance Testing, and prepare four functional test cases for the Academic Progress Dashboard and AI Learning Assistant.  
+Deliverable: Section 6 – Testing Levels and Member 4 Test Cases.
+
+### M4-03: Risk Analysis
+Assigned Member: Member 4  
+Branch: Member-4-Task  
+Description: Identify and assess project risks, including probability, impact and mitigation plans.  
+Deliverable: Section 7 – Risk Analysis.
+
+### M4-04: Project Conclusion
+Assigned Member: Member 4  
+Branch: Member-4-Task  
+Description: Prepare the final project conclusion summarizing the problem, proposed solution and project outcomes within the report's required word limit.  
+Deliverable: Section 8 – Conclusion.
+
+## 5. Board Workflow
+
+The Trello board uses four lists to track task progress:
+
+- To Do: Tasks awaiting work.
+- In Progress: Tasks currently being worked on.
+- Submitted: Tasks submitted by members for coordination and review.
+- Reviewed: Tasks reviewed and approved.
+
+At the time of documentation, the board contains 17 cards: 16 in Submitted and 1 in In Progress.
+
+The Trello board supports task allocation, progress tracking and coordination among the four project members. GitHub branches are used to maintain and integrate the corresponding project files.
